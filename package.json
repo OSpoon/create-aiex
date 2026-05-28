@@ -6,6 +6,12 @@
   "description": "Scaffolding tool for aiex-cli projects — JSON Schema → SQLite with AI-powered extraction",
   "author": "OSpoon <zxin088@gmail.com>",
   "license": "MIT",
+  "homepage": "https://github.com/OSpoon/create-aiex#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OSpoon/create-aiex.git"
+  },
+  "bugs": "https://github.com/OSpoon/create-aiex/issues",
   "keywords": [
     "aiex",
     "scaffold",
@@ -14,6 +20,9 @@
     "sqlite",
     "ai-extraction"
   ],
+  "exports": {
+    "./package.json": "./package.json"
+  },
   "bin": {
     "create-aiex": "./bin/cli.mjs"
   },
@@ -22,6 +31,9 @@
     "dist",
     "template"
   ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "build": "tsdown",
     "dev": "tsdown --watch",
