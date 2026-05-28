@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OSpoon/aiex-cli/main/app/cli/schemas/table-schema.json",
+  "title": "Customer",
+  "description": "Customer information extracted from documents",
+  "type": "object",
+  "table": {
+    "name": "customers",
+    "timestamps": true
+  },
+  "properties": {
+    "id": {
+      "type": "integer",
+      "primary": true,
+      "autoIncrement": true
+    },
+    "name": {
+      "type": "string",
+      "description": "Customer full name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Customer email address",
+      "unique": true
+    },
+    "phone": {
+      "type": "string",
+      "description": "Customer phone number"
+    },
+    "company": {
+      "type": "string",
+      "description": "Company or organization name"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes about the customer"
+    }
+  },
+  "required": ["name"]
+}

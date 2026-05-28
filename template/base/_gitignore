@@ -1,0 +1,35 @@
+# aiex: AI config with API keys
+.aiex/ai-config.json
+
+# aiex: SQLite database
+.aiex/*.db
+.aiex/*.db-journal
+
+# aiex: Generated Drizzle schema
+.aiex/drizzle/
+
+# aiex: Database migrations
+.aiex/migrations/
+
+# aiex: Extracted data output
+.aiex/extracted/
+
+# aiex: Drizzle config (generated at runtime)
+.aiex/drizzle.config.ts
+
+# Dependencies
+node_modules
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~

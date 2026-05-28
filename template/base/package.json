@@ -1,0 +1,18 @@
+{
+  "name": "{{PROJECT_NAME}}",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "extract": "aiex extract",
+    "extract:all": "aiex extract --dir ./input",
+    "schema:generate": "aiex schema --generate",
+    "schema:push": "aiex schema",
+    "watch": "aiex watch --dir ./input",
+    "web": "aiex web",
+    "export": "aiex dump",
+    "doctor": "aiex doctor"
+  },
+  "dependencies": {
+    "aiex-cli": "{{AIEX_CLI_VERSION}}"
+  }
+}

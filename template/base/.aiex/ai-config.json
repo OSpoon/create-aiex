@@ -1,0 +1,29 @@
+{
+  "provider": {
+    "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "apiKey": "",
+    "models": [
+      {
+        "name": "qwen-plus",
+        "capabilities": {
+          "structuredOutput": true
+        }
+      }
+    ],
+    "timeout": 300
+  },
+  "prompt": {
+    "systemTemplate": "You are a professional data extraction assistant. Your task is to extract structured data from text and return a JSON object based on the data structure definition provided below.\n\n{schema}\n\nExtraction requirements:\n1. Extract strictly according to the field names and types defined in the structure\n2. If the text lacks information for a field, set that field to null\n3. Do not add fields that do not exist in the structure definition\n4. Use only facts present in the source text; do not infer, guess, or complete missing values from outside knowledge\n5. Normalize values to the target type: numbers as JSON numbers, booleans as true/false, dates and formatted strings exactly as requested by the field format\n6. For repeated or conflicting mentions, prefer the most specific final value in the source text and ignore placeholder values such as N/A, unknown, TBD, or empty strings\n7. Maintain data accuracy and completeness",
+    "userTemplate": "Please extract data from the following text:\n{text}"
+  },
+  "extraction": {
+    "outputDir": ".aiex/extracted"
+  },
+  "pdf": {
+    "converter": "unpdf"
+  },
+  "webhook": {
+    "enabled": false,
+    "url": ""
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "create-aiex",
+  "type": "module",
+  "version": "0.0.1",
+  "packageManager": "pnpm@10.33.0",
+  "description": "Scaffolding tool for aiex-cli projects — JSON Schema → SQLite with AI-powered extraction",
+  "author": "OSpoon <zxin088@gmail.com>",
+  "license": "MIT",
+  "keywords": [
+    "aiex",
+    "scaffold",
+    "cli",
+    "json-schema",
+    "sqlite",
+    "ai-extraction"
+  ],
+  "bin": {
+    "create-aiex": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "template"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "lint": "eslint .",
+    "prepublishOnly": "pnpm run build",
+    "prepare": "simple-git-hooks",
+    "release": "bumpp --push --tag",
+    "test": "vitest",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.2.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^8.1.1",
+    "@types/node": "^25.6.0",
+    "bumpp": "^11.0.1",
+    "eslint": "^10.2.0",
+    "lint-staged": "^16.4.0",
+    "publint": "^0.3.18",
+    "simple-git-hooks": "^2.13.1",
+    "tsdown": "^0.17.3",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.4"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm exec lint-staged",
+    "pre-push": "pnpm install --frozen-lockfile"
+  },
+  "lint-staged": {
+    "*": "eslint --fix"
+  }
+}
