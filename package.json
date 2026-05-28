@@ -1,7 +1,7 @@
 {
   "name": "create-aiex",
   "type": "module",
-  "version": "0.0.1",
+  "version": "0.0.2-beta.1",
   "packageManager": "pnpm@10.33.0",
   "description": "Scaffolding tool for aiex-cli projects — JSON Schema → SQLite with AI-powered extraction",
   "author": "OSpoon <zxin088@gmail.com>",
